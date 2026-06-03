@@ -5,4 +5,4 @@
 //   Production -> set "" so requests are same-origin ("/api") and nginx
 //                 proxies /api to the backend. Your Ansible role overwrites
 //                 this file (e.g. from a Jinja template) with the right value.
-window.API_BASE = "http://localhost:80";
+window.API_BASE = "";
